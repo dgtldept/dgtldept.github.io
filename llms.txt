@@ -6,6 +6,7 @@
 
 - [Substack — dgtl dept*](https://dgtldept.com): The newsletter. Essays on marketing, technology, and the infrastructure underneath both. Systems over tactics. Published Tuesdays or Thursdays.
 - [GitHub Organization](https://github.com/dgtldept): Open-source marketing automation tools, AI agent architectures, Claude Code skill packs, and resources from dgtl dept* essays.
+- [claude-marketing](https://github.com/dgtldept/claude-marketing): 57 open-source Claude Code skills for marketers: scored Google Ads, Meta Ads, Klaviyo, GA4, Shopify, SEO and AEO/GEO audits. Skill catalog: https://dgtldept.github.io/claude-marketing/
 - [Rebecca Barton — Website](https://rebeccaraebarton.com): Personal site, consulting practice (RRBC), and professional background.
 - [Rebecca Barton — LinkedIn](https://linkedin.com/in/rebeccaraebarton): Professional profile and thought leadership content.
 
